@@ -1,0 +1,22 @@
+competitor-monitor/
+├── backend/
+│   ├── __init__.py
+│   ├── main.py              # FastAPI приложение с логированием
+│   ├── config.py            # Настройки ProxyAPI и логгера
+│   ├── models/
+│   │   ├── __init__.py
+│   │   └── schemas.py       # Pydantic модели
+│   └── services/
+│       ├── __init__.py
+│       ├── openai_service.py    # Работа с ProxyAPI
+│       ├── parser_service.py    # Selenium парсер
+│       └── history_service.py   # История запросов
+├── frontend/
+│   ├── index.html           # Исправленный HTML
+│   ├── styles.css           # Исправленные стили
+│   └── app.js               # JS логика
+├── requirements.txt         # Зависимости (вкл. selenium)
+├── env.example.txt          # Шаблон .env
+├── run.py                   # Скрипт запуска
+├── README.md                # Описание
+└── docs.md                  # Документация
